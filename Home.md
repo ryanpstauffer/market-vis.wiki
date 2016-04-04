@@ -1,1 +1,3 @@
-Welcome to the market-vis wiki!
+Market Visualization Prototype
+
+
