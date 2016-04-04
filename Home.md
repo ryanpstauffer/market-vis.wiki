@@ -4,5 +4,5 @@ Market Visualization Prototype
 
 The goal of this project is to explore and develop an interactive, three-dimensional presentation of financial market data.
 
-Read the white paper here.
+Read my white paper [here](https://github.com/ryanpstauffer/market-vis/files/203158/White.Paper.-.Financial.Market.Data.Visualization.pdf).
 
