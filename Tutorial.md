@@ -33,7 +33,7 @@ Some users have reported issues getting the Python VTK module working on OS X.  
 
 4. Run main.py
 
-    `$ python main.py`
+    `$ python main.py live`
 
 The tickers for the S&P 500 will print across the screen as their data is downloaded via the Google Finance API.  Once data is pulled, a Mayavi scene will launch showing a 3-D visualization of the market data.
 
@@ -116,7 +116,7 @@ The tickers for the S&P 500 will print across the screen as their data is downlo
 
 4. Run main.py:
 
-    `$ python main.py`
+    `$ python market-vis.py live`
 
 The tickers for the S&P 500 will print across the screen as their data is downloaded via the Google Finance API.  Once data is pulled, a Mayavi scene will launch showing a 3-D visualization of the market data.
 
