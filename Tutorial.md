@@ -31,9 +31,13 @@ Some users have reported issues getting the Python VTK module working on OS X.  
 
     `$ git clone https://github.com/ryanpstauffer/market-vis.git`
 
-4. Run the program
+4. Install the package
 
-    `$ python marketvis.py live 20150101 20160101`
+    `$ python setup.py install`
+
+5. Run the program
+
+    `$ marketvis live 20150101 20160101`
 
 The tickers for the S&P 500 will print across the screen as their data is downloaded via the Google Finance API.  Once data is pulled, a Mayavi scene will launch showing a 3-D visualization of the market data.
 
@@ -114,9 +118,13 @@ The tickers for the S&P 500 will print across the screen as their data is downlo
 
     `$ git clone https://github.com/ryanpstauffer/market-vis.git`
 
-4. Run the program:
+4. Install the package
 
-    `$ python marketvis.py live 20150101 20160101`
+    `$ python setup.py install`
+
+5. Run the program:
+
+    `$ marketvis live 20150101 20160101`
 
 The tickers for the S&P 500 will print across the screen as their data is downloaded via the Google Finance API.  Once data is pulled, a Mayavi scene will launch showing a 3-D visualization of the market data.
 
